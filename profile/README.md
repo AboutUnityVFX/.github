@@ -6,18 +6,18 @@
 
 ## 工具与项目
 
-- **图形化特效工作流**　[VisualEffectGraph-Samples](https://github.com/AboutUnityVFXs/VisualEffectGraph-Samples) · [VFXToolbox](https://github.com/AboutUnityVFXs/VFXToolbox)
-- **场景演示与资源处理**　[SpaceshipDemo](https://github.com/AboutUnityVFXs/SpaceshipDemo) · [com.unity.demoteam.mesh-to-sdf](https://github.com/AboutUnityVFXs/com.unity.demoteam.mesh-to-sdf)
+- **图形化特效工作流**　[VisualEffectGraph-Samples](https://github.com/AboutUnityVFX/VisualEffectGraph-Samples) · [VFXToolbox](https://github.com/AboutUnityVFX/VFXToolbox)
+- **场景演示与资源处理**　[SpaceshipDemo](https://github.com/AboutUnityVFX/SpaceshipDemo) · [com.unity.demoteam.mesh-to-sdf](https://github.com/AboutUnityVFX/com.unity.demoteam.mesh-to-sdf)
 
 ## 效果实例
 
-- **闪电与光束**　[Fractal-Lightning-Unity](https://github.com/AboutUnityVFXs/Fractal-Lightning-Unity) · [LightningAndThunder](https://github.com/AboutUnityVFXs/LightningAndThunder) · [Laser-VFX](https://github.com/AboutUnityVFXs/Laser-VFX)
-- **烟雾与地面裂纹**　[AboutUnity/CS2-Smoke-Grenades](https://github.com/AboutUnity/CS2-Smoke-Grenades) · [GroundCracks](https://github.com/AboutUnityVFXs/GroundCracks)
-- **实时影像与拖尾**　[MetavidoVFX](https://github.com/AboutUnityVFXs/MetavidoVFX) · [com.mitay-walle.vertical-trail-renderer](https://github.com/AboutUnityVFXs/com.mitay-walle.vertical-trail-renderer)
+- **闪电与光束**　[Fractal-Lightning-Unity](https://github.com/AboutUnityVFX/Fractal-Lightning-Unity) · [LightningAndThunder](https://github.com/AboutUnityVFX/LightningAndThunder) · [Laser-VFX](https://github.com/AboutUnityVFX/Laser-VFX)
+- **烟雾与地面裂纹**　[AboutUnity/CS2-Smoke-Grenades](https://github.com/AboutUnity/CS2-Smoke-Grenades) · [GroundCracks](https://github.com/AboutUnityVFX/GroundCracks)
+- **实时影像与拖尾**　[MetavidoVFX](https://github.com/AboutUnityVFX/MetavidoVFX) · [com.mitay-walle.vertical-trail-renderer](https://github.com/AboutUnityVFX/com.mitay-walle.vertical-trail-renderer)
 
 ---
 
-[浏览本组织全部仓库](https://github.com/orgs/AboutUnityVFXs/repositories)
+[浏览本组织全部仓库](https://github.com/orgs/AboutUnityVFX/repositories)
 
 ## 相关专题
 
