@@ -22,3 +22,7 @@
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity)
+
+## 动画开发
+
+[GPU 蒙皮与角色播放](https://github.com/AboutUnityGPUAnimation/GPUSkinning) · [GPU 动画专题](https://github.com/AboutUnityGPUAnimation)
